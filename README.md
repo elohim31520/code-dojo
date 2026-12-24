@@ -42,6 +42,13 @@ npm run typecheck
 | 08-all | 自己實作 Promise.all |
 | 09-poll | 輪詢到好為止 |
 | 10-fallback | 主要來源壞了換備援 |
+| 11-paginate | 分頁 API：async generator、for await |
+| 12-promisify | callback 改成 await |
+| 13-series | 一個接一個上傳，連續失敗就停 |
+| 14-request-reply | WebSocket 請求與回覆配對 |
+| 15-cancel | 用 AbortSignal 取消等待 |
+| 16-submit | 下單按鈕防連點：try / finally |
+| 17-load-all | 一起出發、壞一支不影響其他：Promise.all |
 
 ### js-core/　JavaScript 基本功
 
@@ -70,8 +77,9 @@ npm run typecheck
 | 09-currency-exchange | 圖：最短路徑 |
 | 10-exchange-steps | 圖：BFS |
 | 11-friend-circles | 圖：連通分量 |
+| 12-islands | 圖：格子地圖上數島嶼 |
 
-`_test.ts` 是 dsa 題目共用的迷你測試工具。圖論建議照 10 → 11 → 08 → 09 的順序練。
+`_test.ts` 是 dsa 題目共用的迷你測試工具。圖論建議照 10 → 11 → 12 → 08 → 09 的順序練。
 
 ### backend/ 與 vue/　情境草稿
 

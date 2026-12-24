@@ -49,7 +49,7 @@ export function minExchanges(pairs: Pair[], from: string, to: string): number {
     map.get(b)!.push(a)
   }
 
-  const seen = new Set([[from]])
+  const seen = new Set([from])
   const queue: [string, number][] = [[from, 0]]
 
   while (queue.length > 0){

@@ -106,7 +106,7 @@ export interface Emitter {
 }
 
 export function createEmitter(): Emitter {
-  const handlers: new Map<string, Handler[]>()
+  const handlers = new Map<string, Handler[]>()
 
   function add (event: string, fn: Handler, once: boolean ){
     const list = handlers.get(event) ?? []

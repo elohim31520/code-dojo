@@ -53,7 +53,7 @@ export function circleOf(pairs: Pair[], start: string): string[] {
   const seen = new Set([start])
 
   while (queue.length) {
-    const cur = queue.shift()
+    const cur = queue.shift()!
     for (const element of map.get(cur) ?? []) {
       if (seen.has(element)) continue
       seen.add(element)

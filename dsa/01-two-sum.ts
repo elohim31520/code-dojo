@@ -16,6 +16,7 @@ export function twoSum(nums: number[], target: number): [number, number] {
     if (j !== undefined) return [j, i]
     seem.set(nums[i], i)
   }
+  throw new Error('找不到兩數和')
 }
 
 // ---------- 測試（不要改） ----------
